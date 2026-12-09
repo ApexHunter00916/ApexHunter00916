@@ -1,5 +1,4 @@
-- Hi, I’m @ApexHunter00916
+- Hi, I’m Agamjot Singh
 - I’m interested in learning new things also dedicated to work and punctual
-- I’m currently learning 
 - How to reach me g-mail: agamjotkhanna05@gmail.com
--                 contact: +91 9877501602
+                  contact: +91 9877501602
